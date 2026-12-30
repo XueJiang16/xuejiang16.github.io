@@ -12,16 +12,16 @@ redirect_from:
 
 <div class="intro-block" markdown="1">
 
-Hi, I am **Xue Jiang**, a joint Ph.D. student at the Trustworthy Machine Learning and Reasoning (TMLR) Group, Department of Computer Science, Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/), and Southern University of Science and Technology, advised by [Prof. Feng Zheng](https://faculty.sustech.edu.cn/?tagid=fengzheng&iscss=1&snapid=1&orderby=date&go=1&lang=en). In the TMLR Group, I am also co-supervised by [Prof. Feng Liu](https://fengliu90.github.io/index.html) and work closely with [Dr. Zhen Fang](https://fang-zhen.github.io/). From Feb. to Aug. 2025, I visited [RIKEN AIP](https://www.riken.jp/en/research/labs/aip/), working with [Prof. Masashi Sugiyama](https://www.ms.k.u-tokyo.ac.jp/sugi/) and [Dr. Gang Niu](https://niug1984.github.io/).
+Hi, I am **Xue Jiang**, a Ph.D. student at the Trustworthy Machine Learning and Reasoning (TMLR) Group, Department of Computer Science, Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/). I am also co-supervised by [Prof. Feng Liu](https://fengliu90.github.io/index.html) and by [Prof. Feng Zheng](https://faculty.sustech.edu.cn/?tagid=fengzheng&iscss=1&snapid=1&orderby=date&go=1&lang=en). From Feb. to Aug. 2025, I visited [RIKEN AIP](https://www.riken.jp/en/research/labs/aip/), working with [Prof. Masashi Sugiyama](https://www.ms.k.u-tokyo.ac.jp/sugi/) and [Dr. Gang Niu](https://niug1984.github.io/).
 
 My research focuses on building **reliable and trustworthy machine learning systems**, with particular interests in **out-of-distribution detection**, as well as **hallucination mitigation** and **safety** for multimodal large language models.
 
-Please feel free to [email me](mailto:csxjiang@comp.hkbu.edu.hk) for research, collaborations, or a casual chat.
+Please feel free to [email me](mailto:jiangxsnow@gmail.com) for research, collaborations, or a casual chat.
 
 </div>
 
 # Educations
-- *2022.09 - present*, Southern University of Science and Technology (SusTech) & Hong Kong Baptist University (HKBU), Ph.D. in Computer Science.
+- *2022.09 - present*, Hong Kong Baptist University (HKBU), Ph.D. in Computer Science.
 - *2019.09 - 2022.06*, Wuhan University, M.E. in Computer Science.
 - *2015.09 - 2019.06*, Wuhan University, B.E. in Electronic Information Engineering.
 
@@ -32,7 +32,7 @@ Please feel free to [email me](mailto:csxjiang@comp.hkbu.edu.hk) for research, c
 <ul class="pub-list">
   <li>
     <div class="pub-meta"><span class="pub-venue">TPAMI 2026</span></div>
-    <div class="pub-title">Feature Map Matters in Out-of-Distribution Detection <a class="pub-pdf" href="https://openreview.net/pdf?id=ZrY38sUYWs" target="_blank" rel="noopener">[PDF]</a></div>
+    <div class="pub-title">Feature-alteration Robustness for Out-of-distribution Detection <a class="pub-pdf" href="https://drive.google.com/file/d/1aW59QUo6kJoxaXKbriLZtMvGzkJCHsN0/view" target="_blank" rel="noopener">[PDF]</a></div>
     <div class="pub-authors"><strong>X. Jiang</strong>, F. Liu, Z. Fang, H. Chen, T. Liu, F. Zheng, B. Han</div>
     <div class="pub-venue-full">IEEE Transactions on Pattern Analysis and Machine Intelligence</div>
   </li>
