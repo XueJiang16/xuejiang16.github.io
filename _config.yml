@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xue Jiang"
-description              : "OOD detection & trustworthy MLLM."
+description              : "Trustworthy MLLM."
 repository               : "XueJiang16/xuejiang16.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Xue Jiang"
   avatar           : "images/avatar.png"
-  bio              : "Joint Ph.D. student at SusTech & HKBU"
+  bio              : "Ph.D. student at HKBU"
   location         :
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=ajVvHgwAAAAJ&hl"
-  email            : "csxjiang@comp.hkbu.edu.hk"
+  email            : "jiangxsnow@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
